@@ -1,0 +1,24 @@
+# Java build output
+bin/
+out/
+target/
+build/
+*.class
+
+# IDE metadata
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+.vscode/
+
+# Local configuration and credentials
+.env
+.env.*
+application-local.properties
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
